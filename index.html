@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amul Kool Rose | Creamy, Fresh Floral Delight</title>
+    
+    <!-- Meta SEO Tags -->
+    <meta name="description" content="Experience the ultimate refreshment with Amul Kool Rose. Premium pasteurized milk swirled with the delicate fragrance of organic Damask roses. Watch the milky vortex unfold!" />
+    <meta name="keywords" content="Amul, Amul Kool, Amul Kool Rose, Flavored Milk, Rose Milk, Scroll Animation, Creamy Delight, India Milk" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌹</text></svg>" />
+  </head>
+  <body>
+    <!-- Immersive Cinematic Cursor Glow Orb -->
+    <div id="cursor-glow"></div>
+
+    <!-- Liquid Cream Preloader -->
+    <div id="loader-wrapper">
+      <div class="loader-content">
+        <div class="liquid-droplet-container">
+          <div class="liquid-wave"></div>
+          <div class="cream-droplet">
+            <svg viewBox="0 0 100 100" class="droplet-svg">
+              <path d="M50,15 C50,15 25,45 25,65 C25,78 36,85 50,85 C64,85 75,78 75,65 C75,45 50,15 50,15 Z" fill="#FFFDF9" />
+            </svg>
+          </div>
+        </div>
+        <h1 class="loader-title">AMUL KOOL</h1>
+        <p class="loader-subtitle">Chilling the Milk...</p>
+        <div class="loader-progress-container">
+          <div class="loader-progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="loader-percentage" id="progress-percentage">0%</div>
+      </div>
+    </div>
+
+    <!-- Floating Rose Petals Container (Managed by CSS and JS) -->
+    <div id="floating-petals-container"></div>
+
+    <!-- Main Navigation Bar -->
+    <header id="main-header">
+      <div class="header-logo">
+        <span class="logo-amul">Amul</span>
+        <span class="logo-kool">KOOL</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#hero-section" class="nav-link">Home</a>
+        <a href="#ingredients" class="nav-link">Product</a>
+        <a href="#flavors" class="nav-link">Flavours</a>
+        <a href="#order" class="nav-link-cta">Order Chilled</a>
+      </nav>
+      <div class="mobile-toggle" id="mobile-menu-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <!-- Hero Intro Animation Section Container -->
+      <section id="hero-section">
+        <!-- The Animation Canvas -->
+        <canvas id="animation-canvas"></canvas>
+
+        <!-- Glassmorphic Text Overlays that animate automatically -->
+        <div class="story-overlay-container">
+          
+          <!-- Section 1 (Frames 1 to 55) -->
+          <div class="story-card active" id="story-card-1">
+            <span class="story-tag">Symphony of Freshness</span>
+            <h2 class="story-heading">Pure Dairy <span class="highlight-rose">Heritage</span></h2>
+            <p class="story-paragraph">
+              Every drop of Amul Kool begins with high-quality pasture-raised milk. 
+              Rich, creamy, and packed with standard dairy goodness.
+            </p>
+            <div class="story-indicator-bar"><div class="fill"></div></div>
+          </div>
+
+          <!-- Section 2 (Frames 55 to 115) -->
+          <div class="story-card" id="story-card-2">
+            <span class="story-tag">Smooth & Velvety</span>
+            <h2 class="story-heading">Swirled in <span class="highlight-cream">Perfection</span></h2>
+            <p class="story-paragraph">
+              The milk undergoes a specialized homogenization, creating a velvety, luxurious 
+              vortex of rich taste that glides effortlessly across your palate.
+            </p>
+            <div class="story-indicator-bar"><div class="fill"></div></div>
+          </div>
+
+          <!-- Section 3 (Frames 115 to 175) -->
+          <div class="story-card" id="story-card-3">
+            <span class="story-tag">Fragrant Infusion</span>
+            <h2 class="story-heading">Damask <span class="highlight-rose">Rose Essence</span></h2>
+            <p class="story-paragraph">
+              We infuse this creamy river with the delicate syrup of hand-harvested organic 
+              Damask roses, capturing the exotic aroma of true Indian summer.
+            </p>
+            <div class="story-indicator-bar"><div class="fill"></div></div>
+          </div>
+
+          <!-- Section 4 (Frames 175 to 235) -->
+          <div class="story-card" id="story-card-4">
+            <span class="story-tag">Ultimate Refreshment</span>
+            <h2 class="story-heading">Ice Cold <span class="highlight-rose">Amul Kool Rose</span></h2>
+            <p class="story-paragraph">
+              The vortex consolidates into the legendary bottle. Perfectly sweetened, 
+              ideally chilled, and completely ready to refresh your soul!
+            </p>
+            <a href="#order" class="story-btn">Taste the Magic</a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section: Premium Ingredient Spotlight -->
+      <section id="ingredients" class="section-padding">
+        <div class="section-header">
+          <span class="section-tagline">Inside Every Bottle</span>
+          <h2 class="section-title">The Three Pillars of Purity</h2>
+          <p class="section-subtitle">We believe in transparent taste. Here is exactly what creates the unforgettable Rose experience.</p>
+        </div>
+
+        <div class="ingredient-3d-deck">
+          <!-- Card 1: Milk -->
+          <div class="ingredient-3d-card" data-flavor="Milk" style="--accent-rgb: 245, 222, 179; --card-accent: #E0D7CD;">
+            <div class="card-back-glow"></div>
+            <div class="card-shimmer"></div>
+            <div class="card-illustration-wrap" data-depth="0.30">
+              <svg viewBox="0 0 100 100" class="ingredient-svg">
+                <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-dasharray="5 5" class="orbit-ring" />
+                <path d="M50,15 C50,15 25,45 25,65 C25,78 36,85 50,85 C64,85 75,78 75,65 C75,45 50,15 50,15 Z" fill="#FFFDF9" filter="drop-shadow(0 8px 15px rgba(0,0,0,0.06))" />
+                <path d="M40,28 L60,28 L57,15 L43,15 Z" fill="#E0D7CD" />
+                <path d="M28,68 C35,63 40,72 50,68 C60,64 65,71 72,67 C74,66 74,70 74,70 L26,70 Z" fill="rgba(233,30,99,0.1)" />
+              </svg>
+              <span class="card-emoji-badge">🥛</span>
+            </div>
+            <div class="card-text-details" data-depth="0.12">
+              <span class="card-num">01</span>
+              <h3 class="ingredient-title-3d">Fresh Pasture Milk</h3>
+              <p class="ingredient-desc-3d">Sourced daily from pasture farms, rich in natural calcium, pasteurized to create a smooth, velvety texture.</p>
+              <div class="card-badge-row">
+                <span class="tag">100% Pure Dairy</span>
+                <span class="tag">Grade A</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Rose -->
+          <div class="ingredient-3d-card" data-flavor="Rose" style="--accent-rgb: 233, 30, 99; --card-accent: #E91E63;">
+            <div class="card-back-glow"></div>
+            <div class="card-shimmer"></div>
+            <div class="card-illustration-wrap" data-depth="0.30">
+              <svg viewBox="0 0 100 100" class="ingredient-svg">
+                <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(233,30,99,0.2)" stroke-width="2" stroke-dasharray="5 5" class="orbit-ring-reverse" />
+                <path d="M50,22 C43,16 33,20 37,32 C25,35 25,48 40,51 C43,62 57,62 60,51 C75,48 75,35 63,32 C67,20 57,16 50,22 Z" fill="url(#rose-grad-card)" />
+                <path d="M50,22 C47,27 47,38 50,78" stroke="#4CAF50" stroke-width="3" stroke-linecap="round" />
+                <path d="M50,55 C40,50 32,55 32,55" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" />
+                <path d="M50,45 C60,40 68,45 68,45" stroke="#4CAF50" stroke-width="2" stroke-linecap="round" />
+                <defs>
+                  <linearGradient id="rose-grad-card" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FF80AB" />
+                    <stop offset="100%" stop-color="#E91E63" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <span class="card-emoji-badge">🌹</span>
+            </div>
+            <div class="card-text-details" data-depth="0.12">
+              <span class="card-num">02</span>
+              <h3 class="ingredient-title-3d">Damask Rose Petals</h3>
+              <p class="ingredient-desc-3d">Infused with natural syrups derived from selected Damask rose petals, giving it a delicate organic fragrance.</p>
+              <div class="card-badge-row">
+                <span class="tag">Natural Extract</span>
+                <span class="tag">Damask Rose</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Chill -->
+          <div class="ingredient-3d-card" data-flavor="Chill" style="--accent-rgb: 0, 188, 212; --card-accent: #00BCD4;">
+            <div class="card-back-glow"></div>
+            <div class="card-shimmer"></div>
+            <div class="card-illustration-wrap" data-depth="0.30">
+              <svg viewBox="0 0 100 100" class="ingredient-svg">
+                <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(0,188,212,0.2)" stroke-width="2" stroke-dasharray="5 5" class="orbit-ring" />
+                <path d="M50,8 L50,92 M8,50 L92,50 M20,20 L80,80 M20,80 L80,20" stroke="#00BCD4" stroke-width="3" stroke-linecap="round" />
+                <path d="M50,24 L42,32 M50,24 L58,32 M50,76 L42,68 M50,76 L58,68 M24,50 L32,42 M24,50 L32,58 M76,50 L68,42 M76,50 L68,58" stroke="#00BCD4" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+              <span class="card-emoji-badge">❄️</span>
+            </div>
+            <div class="card-text-details" data-depth="0.12">
+              <span class="card-num">03</span>
+              <h3 class="ingredient-title-3d">Perfect Chill Process</h3>
+              <p class="ingredient-desc-3d">Flash-cooled to exactly 4°C immediately after blending to lock in the absolute aromatic flavor notes.</p>
+              <div class="card-badge-row">
+                <span class="tag">Ice-Chilled</span>
+                <span class="tag">Thermal Lock</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Flavor Showcase Carousel -->
+      <section id="flavors" class="section-padding">
+        <div class="section-header">
+          <span class="section-tagline">Explore the Collection</span>
+          <h2 class="section-title">A Symphony of Kool Flavors</h2>
+          <p class="section-subtitle">While Rose is the star of today's splash, discover our other premium blends, crafted with the same rich dairy excellence.</p>
+        </div>
+
+        <div class="flavor-carousel-container">
+          <div class="flavor-carousel-track">
+
+            <!-- Flavor Card 1: Rose -->
+            <div class="flavor-card active" style="--card-color: #E91E63;" data-flavor="Rose">
+              <div class="flavor-card-glow"></div>
+              <div class="flavor-image-placeholder">
+                <div class="inner-circle" style="background: radial-gradient(circle, rgba(233,30,99,0.4) 0%, rgba(233,30,99,0) 70%);" data-depth="0.1"></div>
+                
+                <!-- High-Fidelity SVG Rose Bottle Product -->
+                <svg viewBox="0 0 120 300" class="flavor-bottle-svg" data-depth="0.3">
+                  <!-- Cap -->
+                  <rect x="42" y="10" width="36" height="15" rx="3" fill="#E91E63" />
+                  <rect x="44" y="25" width="32" height="4" fill="rgba(0,0,0,0.15)" />
+                  <!-- Milky liquid inside -->
+                  <path d="M25,142 C27,115 41,75 41,75 L79,75 C79,75 93,115 95,142 L95,258 C95,270 86,282 74,282 L46,282 C34,282 25,270 25,258 Z" fill="#FFE5E8" />
+                  <!-- Liquid level highlights -->
+                  <ellipse cx="60" cy="75" rx="19" ry="5" fill="#FFA2B6" />
+                  <!-- Glass glare outline -->
+                  <path d="M45,25 L75,25 C80,25 82,32 82,38 L80,70 C80,70 95,110 98,140 L98,260 C98,275 88,285 75,285 L45,285 C32,285 22,275 22,260 L22,140 C25,110 40,70 40,70 L38,38 C38,32 40,25 45,25 Z" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" />
+                  <!-- Reflections -->
+                  <path d="M30,150 L30,250" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                  <path d="M90,150 L90,250" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Paper Label -->
+                  <g class="bottle-label-group">
+                    <rect x="26" y="150" width="68" height="75" fill="rgba(255,255,255,0.92)" rx="5" />
+                    <text x="60" y="170" font-family="'Outfit', sans-serif" font-size="8" font-weight="900" fill="#3E2429" text-anchor="middle">AMUL KOOL</text>
+                    <text x="60" y="192" font-family="'Playfair Display', serif" font-size="12" font-weight="900" fill="#E91E63" text-anchor="middle">Rose</text>
+                    <text x="60" y="208" font-family="'Outfit', sans-serif" font-size="5" font-weight="700" fill="#6D5257" text-anchor="middle" letter-spacing="0.5">FLAVORED MILK</text>
+                  </g>
+                </svg>
+                
+                <!-- Floating wiggling ingredients -->
+                <span class="flavor-emoji primary-emoji" data-depth="0.55">🌹</span>
+                <span class="secondary-emoji emoji-float-1" data-depth="0.45">🌸</span>
+                <span class="secondary-emoji emoji-float-2" data-depth="0.65">🍃</span>
+                
+                <span class="flavor-badge-3d" data-depth="0.55">TOP PICK</span>
+              </div>
+              <div class="flavor-details" data-depth="0.12">
+                <div class="flavor-rating">⭐ 4.9 (1,240 reviews)</div>
+                <h3 class="flavor-title">Amul Kool Rose</h3>
+                <p class="flavor-desc">The flagship floral fantasy. Exceptionally sweet, cooling, and swirled with organic damask syrup.</p>
+                <div class="flavor-footer">
+                  <span class="flavor-price">₹30 / 250ml</span>
+                  <a href="#order" class="flavor-select-btn" data-flavor="Rose">Select Flavor</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flavor Card 2: Kesar -->
+            <div class="flavor-card" style="--card-color: #FFB300;" data-flavor="Kesar">
+              <div class="flavor-card-glow"></div>
+              <div class="flavor-image-placeholder">
+                <div class="inner-circle" style="background: radial-gradient(circle, rgba(255,179,0,0.4) 0%, rgba(255,179,0,0) 70%);" data-depth="0.1"></div>
+                
+                <!-- High-Fidelity SVG Kesar Bottle Product -->
+                <svg viewBox="0 0 120 300" class="flavor-bottle-svg" data-depth="0.3">
+                  <!-- Cap -->
+                  <rect x="42" y="10" width="36" height="15" rx="3" fill="#FFB300" />
+                  <rect x="44" y="25" width="32" height="4" fill="rgba(0,0,0,0.15)" />
+                  <!-- Milky liquid inside -->
+                  <path d="M25,142 C27,115 41,75 41,75 L79,75 C79,75 93,115 95,142 L95,258 C95,270 86,282 74,282 L46,282 C34,282 25,270 25,258 Z" fill="#FFF4D4" />
+                  <!-- Liquid level highlights -->
+                  <ellipse cx="60" cy="75" rx="19" ry="5" fill="#FFE28A" />
+                  <!-- Glass glare outline -->
+                  <path d="M45,25 L75,25 C80,25 82,32 82,38 L80,70 C80,70 95,110 98,140 L98,260 C98,275 88,285 75,285 L45,285 C32,285 22,275 22,260 L22,140 C25,110 40,70 40,70 L38,38 C38,32 40,25 45,25 Z" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" />
+                  <!-- Reflections -->
+                  <path d="M30,150 L30,250" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                  <path d="M90,150 L90,250" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Paper Label -->
+                  <g class="bottle-label-group">
+                    <rect x="26" y="150" width="68" height="75" fill="rgba(255,255,255,0.92)" rx="5" />
+                    <text x="60" y="170" font-family="'Outfit', sans-serif" font-size="8" font-weight="900" fill="#3E2429" text-anchor="middle">AMUL KOOL</text>
+                    <text x="60" y="192" font-family="'Playfair Display', serif" font-size="12" font-weight="900" fill="#FF9800" text-anchor="middle">Kesar</text>
+                    <text x="60" y="208" font-family="'Outfit', sans-serif" font-size="5" font-weight="700" fill="#6D5257" text-anchor="middle" letter-spacing="0.5">FLAVORED MILK</text>
+                  </g>
+                </svg>
+                
+                <!-- Floating wiggling ingredients -->
+                <span class="flavor-emoji primary-emoji" data-depth="0.55">🍯</span>
+                <span class="secondary-emoji emoji-float-1" data-depth="0.45">✨</span>
+                <span class="secondary-emoji emoji-float-2" data-depth="0.65">🥛</span>
+                
+                <span class="flavor-badge-3d" data-depth="0.55">ROYAL</span>
+              </div>
+              <div class="flavor-details" data-depth="0.12">
+                <div class="flavor-rating">⭐ 4.8 (950 reviews)</div>
+                <h3 class="flavor-title">Amul Kool Kesar</h3>
+                <p class="flavor-desc">Rich royal saffron threads brewed gently, providing an earthy, luxurious golden drink.</p>
+                <div class="flavor-footer">
+                  <span class="flavor-price">₹30 / 250ml</span>
+                  <a href="#order" class="flavor-select-btn" data-flavor="Kesar">Select Flavor</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flavor Card 3: Badam -->
+            <div class="flavor-card" style="--card-color: #8D6E63;" data-flavor="Badam">
+              <div class="flavor-card-glow"></div>
+              <div class="flavor-image-placeholder">
+                <div class="inner-circle" style="background: radial-gradient(circle, rgba(141,110,99,0.4) 0%, rgba(141,110,99,0) 70%);" data-depth="0.1"></div>
+                
+                <!-- High-Fidelity SVG Badam Bottle Product -->
+                <svg viewBox="0 0 120 300" class="flavor-bottle-svg" data-depth="0.3">
+                  <!-- Cap -->
+                  <rect x="42" y="10" width="36" height="15" rx="3" fill="#8D6E63" />
+                  <rect x="44" y="25" width="32" height="4" fill="rgba(0,0,0,0.15)" />
+                  <!-- Milky liquid inside -->
+                  <path d="M25,142 C27,115 41,75 41,75 L79,75 C79,75 93,115 95,142 L95,258 C95,270 86,282 74,282 L46,282 C34,282 25,270 25,258 Z" fill="#F3ECE2" />
+                  <!-- Liquid level highlights -->
+                  <ellipse cx="60" cy="75" rx="19" ry="5" fill="#E6D6C3" />
+                  <!-- Glass glare outline -->
+                  <path d="M45,25 L75,25 C80,25 82,32 82,38 L80,70 C80,70 95,110 98,140 L98,260 C98,275 88,285 75,285 L45,285 C32,285 22,275 22,260 L22,140 C25,110 40,70 40,70 L38,38 C38,32 40,25 45,25 Z" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" />
+                  <!-- Reflections -->
+                  <path d="M30,150 L30,250" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                  <path d="M90,150 L90,250" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Paper Label -->
+                  <g class="bottle-label-group">
+                    <rect x="26" y="150" width="68" height="75" fill="rgba(255,255,255,0.92)" rx="5" />
+                    <text x="60" y="170" font-family="'Outfit', sans-serif" font-size="8" font-weight="900" fill="#3E2429" text-anchor="middle">AMUL KOOL</text>
+                    <text x="60" y="192" font-family="'Playfair Display', serif" font-size="12" font-weight="900" fill="#795548" text-anchor="middle">Badam</text>
+                    <text x="60" y="208" font-family="'Outfit', sans-serif" font-size="5" font-weight="700" fill="#6D5257" text-anchor="middle" letter-spacing="0.5">FLAVORED MILK</text>
+                  </g>
+                </svg>
+                
+                <!-- Floating wiggling ingredients -->
+                <span class="flavor-emoji primary-emoji" data-depth="0.55">🌰</span>
+                <span class="secondary-emoji emoji-float-1" data-depth="0.45">🍂</span>
+                <span class="secondary-emoji emoji-float-2" data-depth="0.65">🌾</span>
+                
+                <span class="flavor-badge-3d" data-depth="0.55">CRUNCH</span>
+              </div>
+              <div class="flavor-details" data-depth="0.12">
+                <div class="flavor-rating">⭐ 4.7 (810 reviews)</div>
+                <h3 class="flavor-title">Amul Kool Badam</h3>
+                <p class="flavor-desc">Roasted premium almond crumbs blended into thick milk, giving you crunch and energy.</p>
+                <div class="flavor-footer">
+                  <span class="flavor-price">₹30 / 250ml</span>
+                  <a href="#order" class="flavor-select-btn" data-flavor="Badam">Select Flavor</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flavor Card 4: Coco -->
+            <div class="flavor-card" style="--card-color: #3E2723;" data-flavor="Coco">
+              <div class="flavor-card-glow"></div>
+              <div class="flavor-image-placeholder">
+                <div class="inner-circle" style="background: radial-gradient(circle, rgba(62,39,35,0.4) 0%, rgba(62,39,35,0) 70%);" data-depth="0.1"></div>
+                
+                <!-- High-Fidelity SVG Coco Bottle Product -->
+                <svg viewBox="0 0 120 300" class="flavor-bottle-svg" data-depth="0.3">
+                  <!-- Cap -->
+                  <rect x="42" y="10" width="36" height="15" rx="3" fill="#3E2723" />
+                  <rect x="44" y="25" width="32" height="4" fill="rgba(0,0,0,0.15)" />
+                  <!-- Milky liquid inside -->
+                  <path d="M25,142 C27,115 41,75 41,75 L79,75 C79,75 93,115 95,142 L95,258 C95,270 86,282 74,282 L46,282 C34,282 25,270 25,258 Z" fill="#E3D5CA" />
+                  <!-- Liquid level highlights -->
+                  <ellipse cx="60" cy="75" rx="19" ry="5" fill="#D5C3B2" />
+                  <!-- Glass glare outline -->
+                  <path d="M45,25 L75,25 C80,25 82,32 82,38 L80,70 C80,70 95,110 98,140 L98,260 C98,275 88,285 75,285 L45,285 C32,285 22,275 22,260 L22,140 C25,110 40,70 40,70 L38,38 C38,32 40,25 45,25 Z" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" />
+                  <!-- Reflections -->
+                  <path d="M30,150 L30,250" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round" />
+                  <path d="M90,150 L90,250" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-linecap="round" />
+                  <!-- Paper Label -->
+                  <g class="bottle-label-group">
+                    <rect x="26" y="150" width="68" height="75" fill="rgba(255,255,255,0.92)" rx="5" />
+                    <text x="60" y="170" font-family="'Outfit', sans-serif" font-size="8" font-weight="900" fill="#3E2429" text-anchor="middle">AMUL KOOL</text>
+                    <text x="60" y="192" font-family="'Playfair Display', serif" font-size="12" font-weight="900" fill="#3E2723" text-anchor="middle">Coco</text>
+                    <text x="60" y="208" font-family="'Outfit', sans-serif" font-size="5" font-weight="700" fill="#6D5257" text-anchor="middle" letter-spacing="0.5">FLAVORED MILK</text>
+                  </g>
+                </svg>
+                
+                <!-- Floating wiggling ingredients -->
+                <span class="flavor-emoji primary-emoji" data-depth="0.55">🍫</span>
+                <span class="secondary-emoji emoji-float-1" data-depth="0.45">🥛</span>
+                <span class="secondary-emoji emoji-float-2" data-depth="0.65">✨</span>
+                
+                <span class="flavor-badge-3d" data-depth="0.55">RICH</span>
+              </div>
+              <div class="flavor-details" data-depth="0.12">
+                <div class="flavor-rating">⭐ 4.9 (1,840 reviews)</div>
+                <h3 class="flavor-title">Amul Kool Coco</h3>
+                <p class="flavor-desc">Deep rich cocoa powder whisked with milk for chocolate lovers seeking an icy refresher.</p>
+                <div class="flavor-footer">
+                  <span class="flavor-price">₹30 / 250ml</span>
+                  <a href="#order" class="flavor-select-btn" data-flavor="Coco">Select Flavor</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Interactive Order Desk -->
+      <section id="order" class="section-padding">
+        <div class="checkout-grid-container">
+          
+          <!-- Column 1: Live Preview Bottle Customizer & Lab -->
+          <div class="checkout-visual-panel">
+            <div class="visualizer-container">
+              <div class="chamber-backlight"></div>
+              <div class="visualizer-liquid-chamber">
+                <!-- Floating dynamic bottle SVG -->
+                <div class="floating-bottle-wrapper">
+                  <svg viewBox="0 0 120 300" class="live-preview-bottle-svg">
+                    <!-- Glass outer contour -->
+                    <path d="M45,25 L75,25 C80,25 82,32 82,38 L80,70 C80,70 95,110 98,140 L98,260 C98,275 88,285 75,285 L45,285 C32,285 22,275 22,260 L22,140 C25,110 40,70 40,70 L38,38 C38,32 40,25 45,25 Z" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" class="glass-glare" />
+                    <!-- Cap -->
+                    <rect x="42" y="10" width="36" height="15" rx="3" fill="#E91E63" id="preview-cap" />
+                    <rect x="44" y="25" width="32" height="4" fill="rgba(0,0,0,0.15)" />
+                    <!-- Creamy milk liquid inside -->
+                    <path d="M25,142 C27,115 41,75 41,75 L79,75 C79,75 93,115 95,142 L95,258 C95,270 86,282 74,282 L46,282 C34,282 25,270 25,258 Z" fill="#FFE5E8" id="preview-liquid" />
+                    <!-- Liquid level highlights / fluid wave SVGs -->
+                    <ellipse cx="60" cy="75" rx="19" ry="5" fill="#FFA2B6" id="preview-liquid-top" />
+                    <!-- Glass highlights -->
+                    <path d="M30,150 L30,250" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round" />
+                    <path d="M90,150 L90,250" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" stroke-linecap="round" />
+                    <!-- Customizer Label -->
+                    <g id="preview-label-group">
+                      <rect x="26" y="150" width="68" height="75" fill="rgba(255,255,255,0.92)" rx="5" id="preview-label-bg" />
+                      <!-- Brand typography -->
+                      <text x="60" y="170" font-family="'Outfit', sans-serif" font-size="8" font-weight="900" fill="#3E2429" text-anchor="middle">AMUL KOOL</text>
+                      <!-- Selected Flavor Text on Label -->
+                      <text x="60" y="192" font-family="'Playfair Display', serif" font-size="13" font-weight="900" fill="#E91E63" text-anchor="middle" id="preview-flavor-text">Rose</text>
+                      <!-- Subtitle text -->
+                      <text x="60" y="208" font-family="'Outfit', sans-serif" font-size="5" font-weight="700" fill="#6D5257" text-anchor="middle" letter-spacing="1" id="preview-flavor-subtitle">FLAVORED MILK</text>
+                    </g>
+                  </svg>
+                  
+                  <!-- Rising customizer floating bubbles/elements -->
+                  <div class="chamber-particles-emitter" id="chamber-emitter"></div>
+                </div>
+              </div>
+              
+              <!-- Customizer feedback metrics overlay -->
+              <div class="customizer-metrics">
+                <div class="metric-col">
+                  <span class="m-label">Temperature</span>
+                  <span class="m-val" style="color: #00BCD4;">4°C Chilled</span>
+                </div>
+                <div class="metric-col">
+                  <span class="m-label">Craft Purity</span>
+                  <span class="m-val" style="color: #4CAF50;">100% Organic</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="promo-benefits-compact">
+              <div class="promo-benefit">
+                <div class="icon">✓</div>
+                <div class="text"><strong>Free Delivery</strong> – Delivered at sub-zero temperatures.</div>
+              </div>
+              <div class="promo-benefit">
+                <div class="icon">✓</div>
+                <div class="text"><strong>Sealed Purity</strong> – Packaged in glass or eco-friendly high-barrier bottles.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Interactive Checkout Form -->
+          <div class="checkout-card-wrapper">
+            <div class="checkout-card" id="checkout-container-card">
+              <div class="card-header">
+                <h3>Order Chilled Kool</h3>
+                <p>Customize and reserve your complimentary bottle.</p>
+              </div>
+              
+              <form id="checkout-form" onsubmit="return false;">
+                <!-- Flavor Selector -->
+                <div class="form-group">
+                  <label class="form-label">Select Flavor</label>
+                  <div class="custom-radio-group">
+                    <label class="radio-option active">
+                      <input type="radio" name="order-flavor" value="Rose" checked />
+                      <span class="indicator pink"></span>
+                      <span class="label-text">Rose (Recommended)</span>
+                    </label>
+                    <label class="radio-option">
+                      <input type="radio" name="order-flavor" value="Kesar" />
+                      <span class="indicator gold"></span>
+                      <span class="label-text">Kesar Saffron</span>
+                    </label>
+                    <label class="radio-option">
+                      <input type="radio" name="order-flavor" value="Badam" />
+                      <span class="indicator brown"></span>
+                      <span class="label-text">Badam Almond</span>
+                    </label>
+                    <label class="radio-option">
+                      <input type="radio" name="order-flavor" value="Coco" />
+                      <span class="indicator dark-brown"></span>
+                      <span class="label-text">Coco Chocolate</span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Quantity & Pack Type -->
+                <div class="form-row">
+                  <div class="form-group flex-1">
+                    <label class="form-label" for="order-quantity">Quantity</label>
+                    <div class="quantity-stepper">
+                      <button type="button" class="step-btn" id="qty-minus">—</button>
+                      <input type="number" id="order-quantity" value="1" min="1" max="12" readonly />
+                      <button type="button" class="step-btn" id="qty-plus">+</button>
+                    </div>
+                  </div>
+
+                  <div class="form-group flex-1">
+                    <label class="form-label" for="pack-type">Packaging</label>
+                    <select id="pack-type" class="custom-select">
+                      <option value="glass">Classic Glass Bottle</option>
+                      <option value="pet" selected>Premium Cool Pet Bottle</option>
+                      <option value="can">Eco-Sleek Can</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Delivery Details -->
+                <div class="form-group">
+                  <label class="form-label" for="cust-name">Full Name</label>
+                  <input type="text" id="cust-name" class="custom-input" placeholder="e.g. Priyan Singh" required />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="cust-address">Delivery Address</label>
+                  <input type="text" id="cust-address" class="custom-input" placeholder="Apartment, Street, City" required />
+                </div>
+
+                <!-- Checkout Button with liquid effect -->
+                <button type="submit" class="liquid-submit-btn" id="order-submit-btn">
+                  <span class="btn-text">Order Chilled Now</span>
+                  <!-- SVG Double Wave Liquid Background -->
+                  <div class="liquid-wave-container">
+                    <svg viewBox="0 0 120 28" class="wave-svg">
+                      <path d="M0,15 C30,5 90,25 120,15 L120,28 L0,28 Z" fill="rgba(255,255,255,0.18)" class="wave-back" />
+                      <path d="M0,18 C40,8 80,28 120,18 L120,28 L0,28 Z" fill="rgba(255,255,255,0.28)" class="wave-front" />
+                    </svg>
+                  </div>
+                </button>
+              </form>
+            </div>
+            
+            <!-- Success Overlay Card -->
+            <div class="checkout-success-card hidden" id="checkout-success-card">
+              <div class="success-icon-wrapper">
+                <svg viewBox="0 0 64 64" width="60" height="60">
+                  <circle cx="32" cy="32" r="30" fill="#4CAF50" />
+                  <path d="M20 32 L28 40 L44 24" fill="none" stroke="#FFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="success-title">Order Placed Successfully!</h3>
+              <p class="success-text">
+                Congratulations, <strong id="success-user-name">Friend</strong>! Your ice-cold bottle of <strong id="success-flavor-name">Amul Kool Rose</strong> is being packed in insulated cold-boxes.
+              </p>
+              <div class="success-delivery-estimate">
+                <span class="label">Estimated Delivery Time</span>
+                <span class="time">35 - 45 Minutes</span>
+              </div>
+              <button type="button" class="success-reset-btn" id="success-reset-btn">Order Another Flavor</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-amul">Amul</span>
+            <span class="logo-kool">KOOL</span>
+          </div>
+          <p class="footer-desc">The taste of India, modernized through dynamic immersive engineering. Bringing you healthy, delicious dairy beverages since 1946.</p>
+        </div>
+        <div class="footer-links-column">
+          <h4>Vortex Pages</h4>
+          <ul>
+            <li><a href="#scroll-track">The Vortex Sequence</a></li>
+            <li><a href="#ingredients">Natural Ingredients</a></li>
+            <li><a href="#flavors">Flavor Portfolio</a></li>
+            <li><a href="#order">Order Complimentary</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-column">
+          <h4>Our Standards</h4>
+          <ul>
+            <li><a href="#">Amul Dairy Coop</a></li>
+            <li><a href="#">Organic Harvesting</a></li>
+            <li><a href="#">HACCP Quality Lab</a></li>
+            <li><a href="#">Environment & Farmers</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gujarat Cooperative Milk Marketing Federation (GCMMF). All Rights Reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" title="Instagram">📸</a>
+          <a href="#" class="social-icon" title="Twitter">🐦</a>
+          <a href="#" class="social-icon" title="Facebook">👥</a>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
